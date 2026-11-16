@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+/* ---------- Design tokens (university palette) ---------- */
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-bangla: "Noto Sans Bengali", "Inter", ui-sans-serif, sans-serif;
+
+  /* Deep green */
+  --color-forest-900: #06301f;
+  --color-forest-800: #0b4d33;
+  --color-forest-700: #0f5d3d;
+  --color-forest-600: #15734c;
+  --color-forest-500: #1d8a5e;
+
+  /* Warm gold */
+  --color-gold-600: #b8860b;
+  --color-gold-500: #d4a017;
+  --color-gold-400: #e8b93f;
+
+  /* Charcoal */
+  --color-charcoal-900: #14181f;
+  --color-charcoal-800: #1f2430;
+  --color-charcoal-700: #2d3442;
+
+  /* Soft gray */
+  --color-mist-50: #fafbfc;
+  --color-mist-100: #f4f6f8;
+  --color-mist-200: #e6eaef;
+  --color-mist-300: #cfd6df;
+}
+
+/* ---------- Base styles ---------- */
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    @apply bg-mist-100 font-sans text-charcoal-900;
+  }
+
+  /* Bangla text automatically uses Noto Sans Bengali */
+  [lang="bn"],
+  .lang-bn {
+    font-family: var(--font-bangla);
+  }
+}

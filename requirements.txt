@@ -1,0 +1,3 @@
+# Root-level requirements for local development.
+# On Vercel, the backend service installs api/requirements.txt directly.
+-r api/requirements.txt
