@@ -1,35 +1,43 @@
-# ---------- Secrets ----------
+# Environment variables and secrets
 .env
 .env.*
 !.env.example
 
-# ---------- Python ----------
+# Python
 __pycache__/
 *.py[cod]
-*.egg-info/
 .venv/
 venv/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
-*.db
-*.sqlite3
 
-# ---------- Local dev fallbacks (never deployed) ----------
+# Node.js
+node_modules/
+dist/
+*.local
+
+# Frontend
+frontend/dist/
+frontend/.vite/
+
+# Local databases and storage
 .qdrant_local/
 .local_storage/
 
-# ---------- Node / Frontend ----------
-node_modules/
-frontend/dist/
-frontend/.vite/
-*.local
-
-# ---------- Vercel ----------
+# Vercel
 .vercel/
 
-# ---------- OS / Editor ----------
+# Logs
+*.log
+
+# OS and editors
 .DS_Store
 Thumbs.db
 .idea/
 .vscode/
+
+# Local databases and storage
+*.db
+.qdrant_local/
+.local_storage/
